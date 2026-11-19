@@ -1,6 +1,6 @@
 # Design
 
-- **Status:** Foundations approved (2026-11-18); components to be defined.
+- **Status:** Foundations approved (2026-11-18); components approved (2026-11-19).
 - **Related:** [ADR-0003](../03-architecture/decisions/0003-tech-stack.md) (plain CSS with custom properties generated from these tokens)
 
 The SproutPal look should feel like a well-made garden book: warm, calm, trustworthy and easy to read for a long time. Natural without being rustic, and never like a shop.
@@ -55,6 +55,68 @@ A course topic page using these foundations. The texts and the tree sketches are
 
 ![Sample course topic page, dark theme](images/sample-course-topic-dark.png)
 
+## Components
+
+The building blocks of the website. All of them work in both themes and have a visible focus ring for keyboard users.
+
+| Component | Purpose |
+| --- | --- |
+| [Button](#button) | Primary, secondary and quiet actions. |
+| [Admonition](#admonition) | The AsciiDoc tip, note, warning and info blocks in course topics. |
+| [Reference](#reference) | A link to an encyclopedia entry or a course topic. |
+| [Chip](#chip) | Short enum values. |
+| [Fact panel](#fact-panel) | The label–value pairs of an encyclopedia entry. |
+| [Entry card](#entry-card) | An encyclopedia entry in lists and search results. |
+
+### Button
+
+- **Primary:** green fill; one per view, for the main next step (for example „Következő témakör”).
+- **Secondary:** outlined; alternative actions.
+- **Quiet:** green text without border or background; low-emphasis actions inside content.
+- States: hover, focus (3 px `focus` ring), disabled. Radius `radius-md`, semibold label, short Hungarian verb phrases.
+
+![Button](images/components/button.png)
+
+### Admonition
+
+- Four types: **tip** (leaf), **note** (sun), **warning** (blossom), **info** (sky), with the default titles „Tipp”, „Megjegyzés”, „Figyelem”, „Tudtad?”.
+- Every admonition has a title and a round icon, so colour is never the only signal.
+- Tinted background, `radius-md`, no side stripe.
+
+![Admonition](images/components/admonition.png)
+
+### Reference
+
+- A link to an encyclopedia entry or a course topic, stored as an `{id, name}` pair.
+- Green (`leaf-700`), underlined and semibold, so it stands out from ordinary text; the underline gets thicker on hover.
+- **Missing target:** the stored name is shown as plain text, never as a broken link.
+- Lists of references (for example rootstocks or pollinators) are references separated by commas.
+
+![Reference](images/components/reference.png)
+
+### Chip
+
+- Short enum values: **neutral**, **good** (leaf), **warn** (blossom), **season** (sun).
+- The text always carries the meaning; colour only supports it.
+- **Chips are never links.** References always use the Reference component.
+
+![Chip](images/components/chip.png)
+
+### Fact panel
+
+- The label–value pairs of an encyclopedia entry, in a fixed order per entry type.
+- Labels in the `label` style, values in `body-sm`; enum values as chips, references as Reference links.
+- Two columns on desktop, one on mobile.
+
+![Fact panel](images/components/fact-panel.png)
+
+### Entry card
+
+- One encyclopedia entry in lists and search results: kind label, name in the display face, one line of metadata, a few chips.
+- The whole card is the link: green border on hover, focus ring on focus.
+
+![Entry card](images/components/entry-card.png)
+
 ## Next
 
-Components, one by one: button, admonition, reference, chip, fact panel, entry card.
+Page designs (home, course topic, encyclopedia entry) built from these components.
