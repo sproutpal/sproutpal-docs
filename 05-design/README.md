@@ -36,7 +36,7 @@ Two themes, light and dark. Every text colour has at least 4.5:1 contrast on its
 | Family | Use |
 | --- | --- |
 | **Fraunces** (serif) | Headings: `display` 52 px, `h1` 38 px, `h2` 28 px, `h3` 21 px. |
-| **Source Sans 3** (sans) | Text and UI: `body` 18/30 px, `body-sm` 16 px, `caption` 14 px, `label` 13 px uppercase. |
+| **Source Sans 3** (sans) | Text and UI: `body` 18/30 px, `body-sm` 16 px, `caption` 14 px, `label` 13 px uppercase. Component styles (semibold): `button` 16 px, `reference` 18 px, `chip` 14 px. |
 
 Both are free Google Fonts with full Hungarian accents (ő, ű).
 
@@ -44,6 +44,7 @@ Both are free Google Fonts with full Hungarian accents (ő, ű).
 
 - **Spacing:** an 8 px rhythm: `space-1` (4 px), `space-2` (8), `space-3` (12), `space-4` (16), `space-6` (24), `space-8` (32), `space-12` (48), `space-16` (64).
 - **Radius:** `radius-sm` 6 px (inputs, small elements), `radius-md` 12 px (buttons, cards, admonitions), `radius-lg` 24 px (images), `radius-pill` (chips).
+- **Shadow:** `shadow-card` only, and only where a card must lift off the page; by default cards use a `line` hairline instead.
 
 ![Spacing and radius](images/spacing-and-radius.png)
 
