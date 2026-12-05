@@ -23,7 +23,7 @@ Two themes, light and dark. Every text colour has at least 4.5:1 contrast on its
 | --- | --- | --- |
 | Surfaces | `paper`, `paper-alt`, `card` | Page background, secondary surfaces, cards. |
 | Text and lines | `ink`, `ink-muted`, `line`, `line-strong` | Body text, secondary text, hairlines, control borders. |
-| Brand: leaf green | `leaf-700`, `leaf-500`, `leaf-100`, `on-leaf` | Links, primary buttons, references; large shapes; tints; text on green. |
+| Brand: leaf green | `leaf-800`, `leaf-700`, `leaf-500`, `leaf-100`, `on-leaf` | Hover states; links, primary buttons, references; large shapes; tints; text on green. |
 | Note | `sun-800`, `sun-100` | Notes, seasonal highlights. |
 | Warning | `blossom-700`, `blossom-100` | Warnings, harmful practices, susceptibility. |
 | Info | `sky-700`, `sky-100` | Information, external videos. |
@@ -73,7 +73,8 @@ The building blocks of the website. All of them work in both themes and have a v
 - **Primary:** green fill; one per view, for the main next step (for example „Következő témakör”).
 - **Secondary:** outlined; alternative actions.
 - **Quiet:** green text without border or background; low-emphasis actions inside content.
-- States: hover, focus (3 px `focus` ring), disabled. Radius `radius-md`, semibold label, short Hungarian verb phrases.
+- States: hover (primary: `leaf-800` fill; secondary: `leaf-100` fill, `leaf-700` border; quiet: `leaf-100` fill), focus, disabled. Radius `radius-md`, semibold label, short Hungarian verb phrases.
+- **Focus ring (all interactive components):** 3 px `focus` ring outside the element with a 2 px gap (`outline: 3px solid var(--focus); outline-offset: 2px`), so it stays visible on green fills.
 
 ![Button](images/components/button.png)
 
@@ -88,7 +89,7 @@ The building blocks of the website. All of them work in both themes and have a v
 ### Reference
 
 - A link to an encyclopedia entry or a course topic, stored as an `{id, name}` pair.
-- Green (`leaf-700`), underlined and semibold, so it stands out from ordinary text; the underline gets thicker on hover.
+- Green (`leaf-700`), underlined and semibold, so it stands out from ordinary text. On hover it turns `leaf-800` and the underline gets thicker (2 px); on focus it gets the focus ring.
 - **Missing target:** the stored name is shown as plain text, never as a broken link.
 - Lists of references (for example rootstocks or pollinators) are references separated by commas.
 
